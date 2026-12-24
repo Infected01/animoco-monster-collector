@@ -1,0 +1,1 @@
+# animoco-monster-collector
